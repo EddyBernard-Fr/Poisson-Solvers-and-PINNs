@@ -1,0 +1,16 @@
+{
+  "checkpoint": "C:\\Users\\eddyb\\Documents\\Python\\DeepLearning\\Poisson-Solvers-and-PINNs\\results\\checkpoints\\pinn_dirichlet_adam_3000.pt",
+  "perte_initiale": 131.13922156545428,
+  "perte_finale": 0.0013098129786521216,
+  "duree_entrainement_s": 28.741977799996675,
+  "architecture": "PINN_Dirichlet",
+  "optimizer": "Adam",
+  "dtype": "float64",
+  "seed": 42,
+  "n_points_interieurs": 1000,
+  "lr_adam": 0.001,
+  "pretraining_steps": 3000,
+  "log_every": 50,
+  "torch_version": "2.15.0+cpu",
+  "cpu_threads": 1
+}
